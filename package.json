@@ -3,7 +3,7 @@
     "apollo-server": "^2.19.0",
     "apollo-server-express": "^2.19.0",
     "cors": "^2.8.5",
-    "express": "^4.17.1",
+    "express": "^4.22.3",
     "graphql": "^15.4.0",
     "mysql2": "^2.2.5",
     "sequelize": "^6.3.5"
